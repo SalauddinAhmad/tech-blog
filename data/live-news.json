@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T05:34:49+06:00",
+  "lastUpdated": "2026-11-29T11:56:53+06:00",
   "news": [
     {
       "id": "6811ba22810e",
@@ -30,21 +30,6 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire..."
-    },
-    {
-      "id": "bb0be17c4eef",
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-11-28T01:30:50Z",
-      "description": "With an official PC version potentially still months away, fans are getting impatient.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 5,
-      "summary_bn": "",
-      "summary_en": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
       "id": "3953d8b93f75",
@@ -98,7 +83,7 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-11-28T21:47:13Z",
-      "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome! Comments URL: https://news.ycombinator.com/item?id=50682432 Points: 19 # Comments: 13",
+      "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome! Comments URL: https://news.ycombinator.com/item?id=50682432 Points: 42 # Comments: 20",
       "topic": "AI/ML",
       "topicIcon": "🤖",
       "importance": 5,
@@ -122,19 +107,19 @@
       "summary_en": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
     },
     {
-      "id": "7e6740d947b0",
-      "title": "Tech Now",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-11-28T01:00:00Z",
-      "description": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 5,
+      "id": "1fc835a1c650",
+      "title": "Hacker Laws",
+      "link": "https://github.com/dwmkerr/hacker-laws",
+      "source": "Hacker News",
+      "sourceIcon": "hn",
+      "pubDate": "2026-11-29T03:42:13Z",
+      "description": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 8 # Comments: 1",
+      "topic": "Security",
+      "topicIcon": "🔒",
+      "importance": 5,
+      "reliability": 3,
       "summary_bn": "",
-      "summary_en": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently."
+      "summary_en": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: ..."
     },
     {
       "id": "c4e65c85ac77",
@@ -302,21 +287,6 @@
       "summary_en": "Score deals on WIRED-tested headphones, laptops, and soundbars."
     },
     {
-      "id": "7894c64dc70e",
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "source": "Hacker News",
-      "sourceIcon": "hn",
-      "pubDate": "2026-11-28T14:52:45Z",
-      "description": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 144 # Comments: 57",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 3,
-      "summary_bn": "",
-      "summary_en": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id..."
-    },
-    {
       "id": "e1b87e54e0b1",
       "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
       "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
@@ -392,21 +362,6 @@
       "summary_en": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Am..."
     },
     {
-      "id": "7e63089e45dd",
-      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
-      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
-      "source": "Wired",
-      "sourceIcon": "wired",
-      "pubDate": "2026-11-28T18:15:00Z",
-      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
-      "topic": "Other",
-      "topicIcon": "📰",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
-    },
-    {
       "id": "e7920c1c26c1",
       "title": "Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More",
       "link": "https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/",
@@ -450,21 +405,6 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "It’s our favorite portable Bluetooth speaker for three reasons—namely portability, durability, and sound quality."
-    },
-    {
-      "id": "53dfa59d77eb",
-      "title": "Almost every great Black Friday deal is still happening this weekend",
-      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "source": "TheVerge",
-      "sourceIcon": "verge",
-      "pubDate": "2026-11-28T19:02:00Z",
-      "description": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday ..."
     },
     {
       "id": "862f04c2f7ff",
@@ -542,19 +482,49 @@
       "summary_en": "For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite ..."
     },
     {
-      "id": "15544c25e05c",
-      "title": "Yeti Coolers Are up to 30% Off for Black Friday (2026)",
-      "link": "https://www.wired.com/story/yeti-black-friday-sale-11-2026/",
+      "id": "7e63089e45dd",
+      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+      "link": "https://www.wired.com/story/best-black-friday-deals-11-28-2026/",
       "source": "Wired",
       "sourceIcon": "wired",
-      "pubDate": "2026-11-27T23:54:42Z",
-      "description": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 3,
+      "pubDate": "2026-11-28T23:47:11Z",
+      "description": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+      "topic": "Other",
+      "topicIcon": "📰",
+      "importance": 4,
       "reliability": 4,
       "summary_bn": "",
-      "summary_en": "Yeti’s Black Friday deals cover everything from a cooler for the tailgate to a Rambler for your desk."
+      "summary_en": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend."
+    },
+    {
+      "id": "e8a0d415afe3",
+      "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
+      "link": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/",
+      "source": "Wired",
+      "sourceIcon": "wired",
+      "pubDate": "2026-11-29T01:59:08Z",
+      "description": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday right now.",
+      "topic": "Startups",
+      "topicIcon": "🚀",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Keychron makes some of the best keyboards you can buy, and many of our favorite models are on sale for Black Friday righ..."
+    },
+    {
+      "id": "b4832eb8937d",
+      "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
+      "link": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/",
+      "source": "Wired",
+      "sourceIcon": "wired",
+      "pubDate": "2026-11-29T02:00:38Z",
+      "description": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home office upgrades.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "From the breathable Aeron to the Embody we’ve used for more than five years, save 30 percent on these WIRED-tested home ..."
     },
     {
       "id": "3d7512e82c8b",
@@ -737,19 +707,49 @@
       "summary_en": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear."
     },
     {
-      "id": "82d791fb8b44",
-      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "id": "24770d187cbe",
+      "title": "Swift Saw the Secrets of Space Before Falling to Earth",
+      "link": "https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/",
+      "source": "Wired",
+      "sourceIcon": "wired",
+      "pubDate": "2026-11-28T11:30:00Z",
+      "description": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
+      "topic": "Other",
+      "topicIcon": "📰",
+      "importance": 3,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being to..."
+    },
+    {
+      "id": "8b716eecbb95",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
       "sourceIcon": "hn",
-      "pubDate": "2026-11-28T10:37:40Z",
-      "description": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 882 # Comments: 327",
+      "pubDate": "2026-11-28T11:57:04Z",
+      "description": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 296 # Comments: 92",
       "topic": "AI/ML",
       "topicIcon": "🤖",
       "importance": 3,
       "reliability": 3,
       "summary_bn": "",
-      "summary_en": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id..."
+      "summary_en": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/it..."
+    },
+    {
+      "id": "cdacd9a43dba",
+      "title": "7 Pro Tips to Get More Out of the Google Health App",
+      "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+      "source": "Wired",
+      "sourceIcon": "wired",
+      "pubDate": "2026-11-28T12:00:00Z",
+      "description": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Here’s how to make it do more than just the basics.",
+      "topic": "Other",
+      "topicIcon": "📰",
+      "importance": 3,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Google has replaced the fitness tracking software for your Fitbit or Wear OS watch with an app called Google Health. Her..."
     }
   ]
 }
