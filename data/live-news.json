@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T05:48:12+06:00",
+  "lastUpdated": "2026-12-17T10:52:39+06:00",
   "news": [
     {
       "id": "1d4bf704f89b",
@@ -182,21 +182,6 @@
       "summary_en": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercia..."
     },
     {
-      "id": "3db735e6f117",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
-      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
-      "source": "TechCrunch",
-      "sourceIcon": "crunch",
-      "pubDate": "2026-12-16T06:45:18Z",
-      "description": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected."
-    },
-    {
       "id": "4c0036e1229c",
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
@@ -210,21 +195,6 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "Kansas man fighting Airbnb faces sanctions over his AI use."
-    },
-    {
-      "id": "995c0b925577",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-12-16T14:30:12Z",
-      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-      "topic": "Hardware",
-      "topicIcon": "💻",
-      "importance": 5,
-      "reliability": 5,
-      "summary_bn": "",
-      "summary_en": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China..."
     },
     {
       "id": "b15b969e2a1c",
@@ -278,7 +248,7 @@
       "source": "Hacker News",
       "sourceIcon": "hn",
       "pubDate": "2026-12-16T17:54:12Z",
-      "description": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 101 # Comments: 33",
+      "description": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 151 # Comments: 40",
       "topic": "Security",
       "topicIcon": "🔒",
       "importance": 5,
@@ -300,21 +270,6 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "US tech firms found Russian recruiters using their AI and social media tools."
-    },
-    {
-      "id": "8c65bfef756a",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "sourceIcon": "bbc",
-      "pubDate": "2026-12-16T19:05:16Z",
-      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 5,
-      "reliability": 5,
-      "summary_bn": "",
-      "summary_en": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
     },
     {
       "id": "77edf9a2dadc",
@@ -348,11 +303,11 @@
     },
     {
       "id": "6e68675eb90e",
-      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
       "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "sourceIcon": "bbc",
-      "pubDate": "2026-12-16T22:33:13Z",
+      "pubDate": "2026-12-17T00:18:13Z",
       "description": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
       "topic": "AI/ML",
       "topicIcon": "🤖",
@@ -360,6 +315,51 @@
       "reliability": 5,
       "summary_bn": "",
       "summary_en": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
+    },
+    {
+      "id": "8c65bfef756a",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "sourceIcon": "bbc",
+      "pubDate": "2026-12-17T01:19:32Z",
+      "description": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 5,
+      "reliability": 5,
+      "summary_bn": "",
+      "summary_en": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+    },
+    {
+      "id": "995c0b925577",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "sourceIcon": "bbc",
+      "pubDate": "2026-12-17T02:23:09Z",
+      "description": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "topic": "Hardware",
+      "topicIcon": "💻",
+      "importance": 5,
+      "reliability": 5,
+      "summary_bn": "",
+      "summary_en": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's adva..."
+    },
+    {
+      "id": "c123b6bcf7af",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "sourceIcon": "bbc",
+      "pubDate": "2026-12-17T03:28:01Z",
+      "description": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 5,
+      "reliability": 5,
+      "summary_bn": "",
+      "summary_en": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\"."
     },
     {
       "id": "660eb7ba4731",
@@ -465,36 +465,6 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses an..."
-    },
-    {
-      "id": "22171ce007e4",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "sourceIcon": "crunch",
-      "pubDate": "2026-12-16T14:00:00Z",
-      "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI ..."
-    },
-    {
-      "id": "2790e91605f4",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "source": "TechCrunch",
-      "sourceIcon": "crunch",
-      "pubDate": "2026-12-16T15:15:05Z",
-      "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "topic": "AI/ML",
-      "topicIcon": "🤖",
-      "importance": 4,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56..."
     },
     {
       "id": "d03961aee73e",
@@ -668,13 +638,13 @@
       "source": "TechCrunch",
       "sourceIcon": "crunch",
       "pubDate": "2026-12-16T20:48:54Z",
-      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "topic": "Regulation",
       "topicIcon": "⚖️",
       "importance": 4,
       "reliability": 4,
       "summary_bn": "",
-      "summary_en": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially d..."
+      "summary_en": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially ..."
     },
     {
       "id": "b5c9dc9507bf",
@@ -692,6 +662,51 @@
       "summary_en": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027."
     },
     {
+      "id": "7fbfe78b4ab7",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "sourceIcon": "crunch",
+      "pubDate": "2026-12-17T00:21:58Z",
+      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ..."
+    },
+    {
+      "id": "cde412459023",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "sourceIcon": "crunch",
+      "pubDate": "2026-12-17T01:09:22Z",
+      "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app..."
+    },
+    {
+      "id": "a5d28ba22ae3",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "sourceIcon": "crunch",
+      "pubDate": "2026-12-17T01:25:21Z",
+      "description": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "topic": "AI/ML",
+      "topicIcon": "🤖",
+      "importance": 4,
+      "reliability": 4,
+      "summary_bn": "",
+      "summary_en": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
+    },
+    {
       "id": "eb845c98e932",
       "title": "Vimeo Promo Codes: 40% Off This December 2026",
       "link": "https://www.wired.com/story/vimeo-promo-code/",
@@ -705,21 +720,6 @@
       "reliability": 4,
       "summary_bn": "",
       "summary_en": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo."
-    },
-    {
-      "id": "1b9df521ba33",
-      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-      "link": "https://www.wired.com/story/ulta-coupon/",
-      "source": "Wired",
-      "sourceIcon": "wired",
-      "pubDate": "2026-12-16T06:00:00Z",
-      "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-      "topic": "Regulation",
-      "topicIcon": "⚖️",
-      "importance": 3,
-      "reliability": 4,
-      "summary_bn": "",
-      "summary_en": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more."
     },
     {
       "id": "f56e1e9b4a66",
